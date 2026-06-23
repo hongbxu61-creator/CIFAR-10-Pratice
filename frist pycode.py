@@ -104,7 +104,7 @@ new_transform=transforms.Compose([
     transforms.Normalize((0.5,0.5,0.5,),(0.5,0.5,0.5,)),
 
 ])
-
+################
 def load_image(image_path):
     image = Image.open(image_path)
     image=new_transform(image)
